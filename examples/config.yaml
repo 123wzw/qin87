@@ -1,0 +1,32 @@
+grid:
+  nx: 10
+  ny: 10
+  nz: 5
+  dx: 10.0
+  dy: 10.0
+  dz: 5.0
+
+initial_conditions:
+  pressure: 15000000.0
+  water_saturation: 0.2
+
+boundary_conditions:
+  injection_pressure: 20000000.0
+  production_pressure: 10000000.0
+
+time:
+  dt: 8640.0
+  total_days: 365
+  output_interval: 10
+
+fluid_properties:
+  oil_viscosity: 0.001
+  water_viscosity: 0.0005
+
+relative_permeability:
+  swr: 0.2
+  sor: 0.15
+  krw_max: 0.4
+  kro_max: 0.9
+  nw: 2.0
+  no: 2.0
